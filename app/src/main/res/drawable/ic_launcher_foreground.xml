@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- جسم الثعبان -->
+    <path
+        android:fillColor="#3CB85F"
+        android:pathData="M28,78a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#2E9E4F"
+        android:pathData="M40,66a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#3CB85F"
+        android:pathData="M52,54a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#2E9E4F"
+        android:pathData="M52,38a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <!-- راس الثعبان -->
+    <path
+        android:fillColor="#57D977"
+        android:pathData="M62,24a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="#17301C"
+        android:pathData="M69,21a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillColor="#17301C"
+        android:pathData="M77,21a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <!-- لسان -->
+    <path
+        android:strokeColor="#E5484D"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M82,28 L90,30 M90,30 L94,26 M90,30 L94,34" />
+    <!-- تفاحة -->
+    <path
+        android:fillColor="#E5484D"
+        android:pathData="M24,30a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#3CB85F"
+        android:pathData="M31,20c2,-4 7,-5 9,-4c0,4 -4,7 -9,4z" />
+</vector>
